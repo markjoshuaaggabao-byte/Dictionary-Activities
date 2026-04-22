@@ -1,0 +1,51 @@
+#Dictionary Activities
+#Activity 1: Fill in the Blanks
+# Should print Ana
+student = {
+"name": "Ana",
+"age": 20,
+"course": "IT"
+}
+print(student["name"]) 
+print()
+
+#Activity 2: Add and Update
+#Task: 1. Add "grade": 95
+#2. Change age to 21
+student = {"name": "Ana", "age": 20}
+student["grade"] = 95
+student["age"] = 21
+print(student)
+print()
+
+#Activity 3: Loop Through Dictionary
+#Task: Print all keys and values
+# Expected output:
+# brand : Toyota
+# model : Corolla
+# year : 2020
+car = {"brand": "Toyota", "model": "Corolla", "year": 2020}
+for key, value in car.items():
+    print(f"{key} : {value}")
+print()
+   
+#Activity 4 (Challenge): Mini Phonebook
+#Create a dictionary of 3 people and their #phone numbers, then:Ask user for a #name Print the number
+phonebook = {
+"mark" : "0994-258-8982",
+"james" : "0913-167-2681",
+"alexa" : "0991-172-7492"
+}
+name = input("Enter a name: ").lower()
+if name in phonebook:
+ print(f"The number of {name} is: {phonebook[name]}")
+else:
+ print(f"Sorry, {name} is not in the phonebook.")
+phonebook ={
+"mark" : "0994-258-8982",
+"james" : "0913-167-2681",
+"alexa" : "0991-172-7492" }
+if name in phonebook:    
+    print(f"The number of {name} is: {phonebook[name]}")
+else:
+    print(f"Sorry, {name} is not in the phonebook.")
